@@ -1,0 +1,398 @@
+{
+ "targets": {
+  "oee": {
+   "label": "OEE (%)",
+   "baseline": {
+    "mae": 7.172343687773794,
+    "r2": 0.18140657900015322
+   },
+   "sets": {
+    "A. Dasar (sensor + produk)": {
+     "rows": [
+      {
+       "model": "Ridge",
+       "mae": 6.738527089598752,
+       "r2": 0.4494601865400092,
+       "cv_mae": 8.443807148250269
+      },
+      {
+       "model": "RandomForest",
+       "mae": 6.650339400542544,
+       "r2": 0.45115967947859936,
+       "cv_mae": 8.327570593450009
+      },
+      {
+       "model": "GradientBoosting",
+       "mae": 6.419387923105812,
+       "r2": 0.46747527817989565,
+       "cv_mae": 8.322117910976502
+      }
+     ],
+     "best": "GradientBoosting"
+    },
+    "B. + Kondisi extruder": {
+     "rows": [
+      {
+       "model": "Ridge",
+       "mae": 6.779128067998735,
+       "r2": 0.4456668144904422,
+       "cv_mae": 8.463760692377573
+      },
+      {
+       "model": "RandomForest",
+       "mae": 6.998053739547514,
+       "r2": 0.4306764917652163,
+       "cv_mae": 8.544140567644426
+      },
+      {
+       "model": "GradientBoosting",
+       "mae": 6.697529923186078,
+       "r2": 0.4638742708536234,
+       "cv_mae": 8.646640076182905
+      }
+     ],
+     "best": "Ridge"
+    },
+    "C. + Extruder + tooling dies": {
+     "rows": [
+      {
+       "model": "Ridge",
+       "mae": 6.814184646227633,
+       "r2": 0.44345257523329673,
+       "cv_mae": 8.746390636174254
+      },
+      {
+       "model": "RandomForest",
+       "mae": 7.0621888816283445,
+       "r2": 0.4264100197300693,
+       "cv_mae": 8.551620636955764
+      },
+      {
+       "model": "GradientBoosting",
+       "mae": 6.686074875243581,
+       "r2": 0.46433354448703046,
+       "cv_mae": 8.627231513544498
+      }
+     ],
+     "best": "RandomForest"
+    }
+   }
+  },
+  "rej_pct": {
+   "label": "Reject (%)",
+   "baseline": {
+    "mae": 3.153562520747499,
+    "r2": 0.20765527665759975
+   },
+   "sets": {
+    "A. Dasar (sensor + produk)": {
+     "rows": [
+      {
+       "model": "Ridge",
+       "mae": 3.4068592309534576,
+       "r2": 0.32644879831855034,
+       "cv_mae": 4.730528580618855
+      },
+      {
+       "model": "RandomForest",
+       "mae": 3.98908935091632,
+       "r2": 0.16574508855871717,
+       "cv_mae": 4.88753177619324
+      },
+      {
+       "model": "GradientBoosting",
+       "mae": 3.7117768006201723,
+       "r2": 0.2397716486365683,
+       "cv_mae": 4.834125501936806
+      }
+     ],
+     "best": "Ridge"
+    },
+    "B. + Kondisi extruder": {
+     "rows": [
+      {
+       "model": "Ridge",
+       "mae": 3.40527020879168,
+       "r2": 0.312823385886287,
+       "cv_mae": 4.75561714386251
+      },
+      {
+       "model": "RandomForest",
+       "mae": 4.174834299403812,
+       "r2": 0.1781518516914875,
+       "cv_mae": 4.953052688903255
+      },
+      {
+       "model": "GradientBoosting",
+       "mae": 3.772782346618447,
+       "r2": 0.2352102644254982,
+       "cv_mae": 4.788610844078402
+      }
+     ],
+     "best": "Ridge"
+    },
+    "C. + Extruder + tooling dies": {
+     "rows": [
+      {
+       "model": "Ridge",
+       "mae": 3.582141040982499,
+       "r2": 0.27547039438536425,
+       "cv_mae": 4.850855577266447
+      },
+      {
+       "model": "RandomForest",
+       "mae": 4.282975018569782,
+       "r2": 0.1754878299333863,
+       "cv_mae": 4.971915756609667
+      },
+      {
+       "model": "GradientBoosting",
+       "mae": 3.8976884773805938,
+       "r2": 0.14418753012815821,
+       "cv_mae": 4.82126569010293
+      }
+     ],
+     "best": "GradientBoosting"
+    }
+   }
+  },
+  "kwh": {
+   "label": "Energi (kWh/kg)",
+   "baseline": {
+    "mae": 0.030434099153567113,
+    "r2": 0.26109119364735767
+   },
+   "sets": {
+    "A. Dasar (sensor + produk)": {
+     "rows": [
+      {
+       "model": "Ridge",
+       "mae": 0.03134867725236815,
+       "r2": 0.32377905992121114,
+       "cv_mae": 0.03514260519727679
+      },
+      {
+       "model": "RandomForest",
+       "mae": 0.03234845806188068,
+       "r2": 0.32766887863595906,
+       "cv_mae": 0.03714122140098274
+      },
+      {
+       "model": "GradientBoosting",
+       "mae": 0.031215357644708633,
+       "r2": 0.3119143167222146,
+       "cv_mae": 0.03639840675278419
+      }
+     ],
+     "best": "Ridge"
+    },
+    "B. + Kondisi extruder": {
+     "rows": [
+      {
+       "model": "Ridge",
+       "mae": 0.031188265327561093,
+       "r2": 0.30986904094094925,
+       "cv_mae": 0.03475222013777746
+      },
+      {
+       "model": "RandomForest",
+       "mae": 0.03408053972865994,
+       "r2": 0.28564806106123575,
+       "cv_mae": 0.038533568941753214
+      },
+      {
+       "model": "GradientBoosting",
+       "mae": 0.03579490506894525,
+       "r2": 0.2452621481256838,
+       "cv_mae": 0.04106519399135561
+      }
+     ],
+     "best": "Ridge"
+    },
+    "C. + Extruder + tooling dies": {
+     "rows": [
+      {
+       "model": "Ridge",
+       "mae": 0.03302693986216601,
+       "r2": 0.2921400803802703,
+       "cv_mae": 0.03629972312222365
+      },
+      {
+       "model": "RandomForest",
+       "mae": 0.034327763984801425,
+       "r2": 0.27992151446326596,
+       "cv_mae": 0.03858774972540886
+      },
+      {
+       "model": "GradientBoosting",
+       "mae": 0.03302298750813318,
+       "r2": 0.2901884312300974,
+       "cv_mae": 0.04100354312790874
+      }
+     ],
+     "best": "Ridge"
+    }
+   }
+  },
+  "pr": {
+   "label": "PR (%)",
+   "baseline": {
+    "mae": 4.798729589804859,
+    "r2": 0.2425093685331159
+   },
+   "sets": {
+    "A. Dasar (sensor + produk)": {
+     "rows": [
+      {
+       "model": "Ridge",
+       "mae": 5.319732366991531,
+       "r2": 0.4348046251245843,
+       "cv_mae": 6.9567367296076865
+      },
+      {
+       "model": "RandomForest",
+       "mae": 4.9519945406753845,
+       "r2": 0.4465914639108953,
+       "cv_mae": 7.051120061054932
+      },
+      {
+       "model": "GradientBoosting",
+       "mae": 5.014372493143187,
+       "r2": 0.46746454319065944,
+       "cv_mae": 7.050614378452197
+      }
+     ],
+     "best": "Ridge"
+    },
+    "B. + Kondisi extruder": {
+     "rows": [
+      {
+       "model": "Ridge",
+       "mae": 5.621723505068942,
+       "r2": 0.41819361373560526,
+       "cv_mae": 7.321429962472571
+      },
+      {
+       "model": "RandomForest",
+       "mae": 5.547229228069263,
+       "r2": 0.39128712563268786,
+       "cv_mae": 7.524504713126987
+      },
+      {
+       "model": "GradientBoosting",
+       "mae": 5.343286398453719,
+       "r2": 0.43888734890998893,
+       "cv_mae": 7.689767218274923
+      }
+     ],
+     "best": "Ridge"
+    },
+    "C. + Extruder + tooling dies": {
+     "rows": [
+      {
+       "model": "Ridge",
+       "mae": 5.627045552926675,
+       "r2": 0.4143612038569785,
+       "cv_mae": 7.2763496831595615
+      },
+      {
+       "model": "RandomForest",
+       "mae": 5.579019292887424,
+       "r2": 0.3904298270211153,
+       "cv_mae": 7.529453772429696
+      },
+      {
+       "model": "GradientBoosting",
+       "mae": 5.386584797312787,
+       "r2": 0.43248285281940424,
+       "cv_mae": 7.6290121316389286
+      }
+     ],
+     "best": "Ridge"
+    }
+   }
+  }
+ },
+ "importance": [
+  {
+   "feature": "roll_oee",
+   "drop": 2.211562405670074
+  },
+  {
+   "feature": "dos_rel",
+   "drop": 1.0180690586807304
+  },
+  {
+   "feature": "line",
+   "drop": 0.5858459159088814
+  },
+  {
+   "feature": "gearbox_life_frac",
+   "drop": 0.2884232305199809
+  },
+  {
+   "feature": "melt",
+   "drop": 0.20095091091878725
+  },
+  {
+   "feature": "screw_age_h",
+   "drop": 0.1672500577869437
+  },
+  {
+   "feature": "recipe",
+   "drop": 0.12933356257343664
+  },
+  {
+   "feature": "dies",
+   "drop": 0.12085440696479814
+  },
+  {
+   "feature": "roll_rej",
+   "drop": 0.08251909190732505
+  },
+  {
+   "feature": "load",
+   "drop": 0.08139056928798176
+  },
+  {
+   "feature": "barrel_life_frac",
+   "drop": 0.06538198318447286
+  },
+  {
+   "feature": "screw_life_frac",
+   "drop": 0.055983966073706884
+  },
+  {
+   "feature": "silo",
+   "drop": 0.05046860655539067
+  },
+  {
+   "feature": "product",
+   "drop": 0.04399030415504157
+  },
+  {
+   "feature": "shift",
+   "drop": 0.03245191717120353
+  },
+  {
+   "feature": "dies_days_since_event",
+   "drop": 0.0016432349644000866
+  },
+  {
+   "feature": "screw_replaced",
+   "drop": 0.0
+  },
+  {
+   "feature": "dies_events_30d",
+   "drop": 0.0
+  },
+  {
+   "feature": "dies_known",
+   "drop": 0.0
+  }
+ ],
+ "rows": 10196,
+ "train": 7685,
+ "holdout": 2511,
+ "seconds": 110.3
+}
